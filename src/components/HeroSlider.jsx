@@ -9,23 +9,27 @@ const HeroSlider = ({ onBookingClick }) => {
   const { vehicles: dynamicVehicles } = useData();
   
   // Use dynamic vehicles from context, fall back to static vehicles
-  const displayVehicles = dynamicVehicles.length > 0 ? dynamicVehicles : [{
-    id: 'tank-300',
-    name: 'Tank 300',
-    model: 'Tank 300',
-    edition: 'Luxury Edition',
-    image: 'https://images.unsplash.com/photo-1542362567-b07e5e58a374?w=800&h=600&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1542362567-b07e5e58a374?w=1920&h=1080&fit=crop',
-    specs: {
-      horsepower: currentVehicle.specs?.horsepower || 'Standard',
-      torque: currentVehicle.specs?.torque || 'Standard',
-      acceleration: currentVehicle.specs?.acceleration || 'Standard',
-      topSpeed: currentVehicle.specs?.topSpeed || 'Standard',
-      engine: currentVehicle.specs?.engine || 'Standard'
-    },
-    features: ['Premium Audio', 'Leather Seats', 'Panoramic Roof', 'Advanced Safety'],
-    price: '$95,000'
-  }];
+  const displayVehicles = dynamicVehicles.length > 0 ? dynamicVehicles : [
+    {
+      id: 'tank-300',
+      name: 'Bodon 300',
+      model: 'Tank 300',
+      edition: 'Luxury Edition',
+      image: 'https://images.unsplash.com/photo-1542362567-b07e5e58a374?w=800&h=600&fit=crop',
+      heroImage: 'https://images.unsplash.com/photo-1542362567-b07e5e58a374?w=1920&h=1080&fit=crop',
+      specs: {
+        horsepower: '450 HP',
+        torque: '600 lb-ft',
+        acceleration: '0-60 in 5.5s',
+        topSpeed: '155 mph',
+        engine: '3.0L Turbo V6'
+      },
+      features: ['Premium Audio', 'Leather Seats', 'Panoramic Roof', 'Advanced Safety'],
+      price: '$95,000'
+    }
+  ];
+
+  const currentVehicle = displayVehicles[currentIndex];
 
   const handleScroll = (elementId) => {
     console.log(`Scrolling to ${elementId}`);
@@ -56,8 +60,6 @@ const HeroSlider = ({ onBookingClick }) => {
 
     return () => clearInterval(interval);
   }, [isAutoPlaying, currentIndex, displayVehicles.length]);
-
-  const currentVehicle = displayVehicles[currentIndex];
 
   const slideVariants = {
     hidden: { opacity: 0, scale: 1.1 },

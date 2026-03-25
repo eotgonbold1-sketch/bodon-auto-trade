@@ -17,11 +17,11 @@ const VehicleGrid = ({ onBookingClick, onScrollToVehicles }) => {
       edition: 'Luxury Edition',
       image: 'https://images.unsplash.com/photo-1542362567-b07e5e58a374?w=800&h=600&fit=crop',
       specs: {
-        horsepower: displayVehicles[0]?.specs?.horsepower || 'Standard',
-        torque: displayVehicles[0]?.specs?.torque || 'Standard',
-        acceleration: displayVehicles[0]?.specs?.acceleration || 'Standard',
-        topSpeed: displayVehicles[0]?.specs?.topSpeed || 'Standard',
-        engine: displayVehicles[0]?.specs?.engine || 'Standard'
+        horsepower: '450 HP',
+        torque: '600 lb-ft',
+        acceleration: '0-60 in 5.5s',
+        topSpeed: '155 mph',
+        engine: '3.0L Turbo V6'
       },
       features: ['Premium Audio', 'Leather Seats', 'Panoramic Roof', 'Advanced Safety'],
       price: '$95,000'
