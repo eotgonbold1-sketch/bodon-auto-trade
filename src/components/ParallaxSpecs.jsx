@@ -112,7 +112,7 @@ const ParallaxSpecs = () => {
       </motion.div>
 
       {/* Main Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-8 py-32">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
         {/* Section Header */}
         <motion.div
           className="text-center mb-20"
@@ -134,7 +134,7 @@ const ParallaxSpecs = () => {
 
           <motion.h2
             variants={itemVariants}
-            className="text-5xl lg:text-7xl font-bold text-white mb-6 tracking-wider"
+            className="text-3xl sm:text-4xl lg:text-5xl lg:text-7xl font-bold text-white mb-6 tracking-wider"
           >
             Engineered for
             <span className="block text-gold">Excellence</span>
@@ -142,7 +142,7 @@ const ParallaxSpecs = () => {
 
           <motion.p
             variants={itemVariants}
-            className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+            className="text-base sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
           >
             Every Tank vehicle is meticulously crafted with cutting-edge technology and premium materials 
             to deliver an unparalleled driving experience that combines luxury with rugged capability.
@@ -151,7 +151,7 @@ const ParallaxSpecs = () => {
 
         {/* Stats Grid */}
         <motion.div
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-20"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -214,17 +214,17 @@ const ParallaxSpecs = () => {
         {/* Featured Vehicles Performance */}
         <motion.div
           style={{ scale: smoothScale }}
-          className="bg-white/5 backdrop-blur-sm rounded-3xl p-12 border border-white/10"
+          className="bg-white/5 backdrop-blur-sm rounded-3xl p-6 sm:p-8 lg:p-12 border border-white/10"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
           variants={containerVariants}
         >
           <motion.div variants={itemVariants} className="text-center mb-12">
-            <h3 className="text-4xl font-bold text-white mb-4 tracking-wider">
+            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-4 tracking-wider">
               Автопаркийн үзүүлэлт
             </h3>
-            <p className="text-gray-300 text-lg">
+            <p className="text-base sm:text-lg text-gray-300">
               Бидний Bodon автопаркийн техникйн үзүүлэлтүүд харьцуулж үзнэ үү
             </p>
           </motion.div>
@@ -234,12 +234,12 @@ const ParallaxSpecs = () => {
             className="overflow-x-auto"
           >
             {vehicles.length > 0 ? (
-              <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 min-w-[1000px]">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 lg:gap-6 min-w-[800px] sm:min-w-[1000px]">
                 {vehicles.slice(0, 5).map((vehicle, index) => (
                   <motion.div
                     key={vehicle.id}
                     whileHover={{ y: -5, scale: 1.02 }}
-                    className="bg-gradient-to-br from-white/5 to-white/[0.02] rounded-2xl p-6 border border-white/10 hover:border-gold/50 transition-all duration-300"
+                    className="bg-gradient-to-br from-white/5 to-white/[0.02] rounded-2xl p-4 sm:p-6 border border-white/10 hover:border-gold/50 transition-all duration-300"
                   >
                     <h4 className="text-xl font-bold text-gold mb-4">{vehicle.name}</h4>
                     

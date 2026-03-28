@@ -156,14 +156,14 @@ const HeroSlider = ({ onBookingClick }) => {
             
             <motion.h1 
               variants={textVariants}
-              className="text-5xl lg:text-7xl font-bold mb-6 leading-tight"
+              className="text-3xl sm:text-4xl lg:text-7xl font-bold mb-6 leading-tight"
             >
               {currentVehicle.name}
             </motion.h1>
             
             <motion.p 
               variants={textVariants}
-              className="text-xl text-gray-300 mb-8 leading-relaxed"
+              className="text-base sm:text-xl text-gray-300 mb-8 leading-relaxed"
             >
               Хүч чадлыг мэдэр, Luxury загварын эрхэмсэг байдал. 
               {currentVehicle.features.slice(0, 2).join(', ')}.
@@ -202,14 +202,14 @@ const HeroSlider = ({ onBookingClick }) => {
             
             <motion.div 
               variants={textVariants}
-              className="mt-8 grid grid-cols-2 gap-6"
+              className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6"
             >
               <div>
-                <p className="text-3xl font-bold text-gold">{currentVehicle.specs.horsepower}</p>
+                <p className="text-2xl sm:text-3xl font-bold text-gold">{currentVehicle.specs.horsepower}</p>
                 <p className="text-gray-400">Морины хүч</p>
               </div>
               <div>
-                <p className="text-3xl font-bold text-gold">{currentVehicle.specs.acceleration}</p>
+                <p className="text-2xl sm:text-3xl font-bold text-gold">{currentVehicle.specs.acceleration}</p>
                 <p className="text-gray-400">Хурдатгал</p>
               </div>
             </motion.div>

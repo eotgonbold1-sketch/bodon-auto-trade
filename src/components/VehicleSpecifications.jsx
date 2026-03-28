@@ -160,7 +160,7 @@ const VehicleSpecifications = () => {
 
         {/* Vehicle Comparison Table */}
         <motion.div
-          className="bg-white/5 backdrop-blur-sm rounded-3xl p-8 border border-white/10"
+          className="bg-white/5 backdrop-blur-sm rounded-3xl p-4 sm:p-6 lg:p-8 border border-white/10"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -168,7 +168,7 @@ const VehicleSpecifications = () => {
         >
           <motion.h3
             variants={itemVariants}
-            className="text-3xl font-bold text-white mb-8 text-center"
+            className="text-2xl sm:text-3xl font-bold text-white mb-8 text-center"
           >
             Model Comparison
           </motion.h3>
@@ -180,12 +180,12 @@ const VehicleSpecifications = () => {
             <table className="w-full">
               <thead>
                 <tr className="border-b border-white/20">
-                  <th className="text-left py-4 px-4 text-gray-400 font-semibold">Загвар</th>
-                  <th className="text-center py-4 px-4 text-gray-400 font-semibold">Хөдөлгүүр</th>
-                  <th className="text-center py-4 px-4 text-gray-400 font-semibold">Морины хүч</th>
-                  <th className="text-center py-4 px-4 text-gray-400 font-semibold">0-100 км/ц</th>
-                  <th className="text-center py-4 px-4 text-gray-400 font-semibold">Дээд хурд</th>
-                  <th className="text-center py-4 px-4 text-gray-400 font-semibold">Үнэ</th>
+                  <th className="text-left py-2 px-2 sm:py-4 sm:px-4 text-gray-400 font-semibold text-sm sm:text-base">Загвар</th>
+                  <th className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gray-400 font-semibold text-sm sm:text-base">Хөдөлгүүр</th>
+                  <th className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gray-400 font-semibold text-sm sm:text-base">Морины хүч</th>
+                  <th className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gray-400 font-semibold text-sm sm:text-base">0-100 км/ц</th>
+                  <th className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gray-400 font-semibold text-sm sm:text-base">Дээд хурд</th>
+                  <th className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gray-400 font-semibold text-sm sm:text-base">Үнэ</th>
                 </tr>
               </thead>
               <tbody>
@@ -195,17 +195,17 @@ const VehicleSpecifications = () => {
                     variants={itemVariants}
                     className="border-b border-white/10 hover:bg-white/5 transition-colors"
                   >
-                    <td className="py-4 px-4">
+                    <td className="py-2 px-2 sm:py-4 sm:px-4">
                       <div>
-                        <div className="text-white font-semibold">{vehicle.name}</div>
-                        <div className="text-gray-400 text-sm">{vehicle.edition}</div>
+                        <div className="text-white font-semibold text-sm sm:text-base">{vehicle.name}</div>
+                        <div className="text-gray-400 text-xs sm:text-sm">{vehicle.edition}</div>
                       </div>
                     </td>
-                    <td className="text-center py-4 px-4 text-white">{vehicle.specs.engine}</td>
-                    <td className="text-center py-4 px-4 text-gold font-bold">{vehicle.specs.horsepower} HP</td>
-                    <td className="text-center py-4 px-4 text-white">{vehicle.specs.acceleration}</td>
-                    <td className="text-center py-4 px-4 text-white">{vehicle.specs.topSpeed}</td>
-                    <td className="text-center py-4 px-4 text-gold font-bold">{vehicle.price}</td>
+                    <td className="text-center py-2 px-2 sm:py-4 sm:px-4 text-white text-sm sm:text-base">{vehicle.specs.engine}</td>
+                    <td className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gold font-bold text-sm sm:text-base">{vehicle.specs.horsepower} HP</td>
+                    <td className="text-center py-2 px-2 sm:py-4 sm:px-4 text-white text-sm sm:text-base">{vehicle.specs.acceleration}</td>
+                    <td className="text-center py-2 px-2 sm:py-4 sm:px-4 text-white text-sm sm:text-base">{vehicle.specs.topSpeed}</td>
+                    <td className="text-center py-2 px-2 sm:py-4 sm:px-4 text-gold font-bold text-sm sm:text-base">{vehicle.price}</td>
                   </motion.tr>
                 ))}
               </tbody>

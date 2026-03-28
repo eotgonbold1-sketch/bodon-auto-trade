@@ -126,7 +126,7 @@ const VehicleGrid = ({ onBookingClick, onScrollToVehicles }) => {
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=1080&fit=crop')] bg-cover bg-center" />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
           className="text-center mb-20"
@@ -147,7 +147,7 @@ const VehicleGrid = ({ onBookingClick, onScrollToVehicles }) => {
 
           <motion.h2
             variants={itemVariants}
-            className="text-5xl lg:text-7xl font-bold text-white mb-6 tracking-wider"
+            className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6 tracking-wider"
           >
             Available
             <span className="block text-gold">Tuned Tanks</span>
@@ -155,7 +155,7 @@ const VehicleGrid = ({ onBookingClick, onScrollToVehicles }) => {
 
           <motion.p
             variants={itemVariants}
-            className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+            className="text-base sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
           >
             Discover our exclusive collection of custom-modified Tank vehicles, 
             each engineered to deliver the perfect balance of luxury and performance.
@@ -164,7 +164,7 @@ const VehicleGrid = ({ onBookingClick, onScrollToVehicles }) => {
 
         {/* Vehicle Grid */}
         <motion.div
-          className="grid grid-cols-1 md:grid-cols-2 gap-12"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
